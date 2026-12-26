@@ -7,7 +7,7 @@ Classifying houses from photos with `gpt-4o-mini`, two ways:
 
 On four public sample photos, the "decide" prompt matched our own judgment once. The "describe + rule" approach matched all four, including an empty, run-down house that the first prompt called "Good" and rated Low.
 
-📖 Article: [add your Medium link]
+📖 Article: [Let Your LLM Describe, Not Decide](https://medium.com/@alvansaid/let-your-llm-describe-not-decide-81797e662644)
 
 ## What's inside
 
@@ -29,7 +29,7 @@ On four public sample photos, the "decide" prompt matched our own judgment once.
    export OPENAI_BASE_URL="https://your-provider/v1"
    ```
 
-3. Download the photos from the links below into a `photos/` folder, then run the notebook.
+3. Download the photos from the links below into a `photos/` folder. Rename them to match the file names in the notebook's `image_path` lines (for example `pexels-tomfisk-3245120.jpg`), or edit `image_path` to match your files. Then run the notebook.
 
 ## Sample photos
 
